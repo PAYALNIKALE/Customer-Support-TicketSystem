@@ -1,0 +1,179 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap");
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #8e52ee, #8f9cb3);
+  font-family: "Inter", sans-serif;
+}
+
+/* CONTAINER */
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CARD */
+.card {
+  background: #ffffff;
+  padding: 30px;
+  width: 420px;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+  animation: fade 0.4s ease-in;
+}
+
+/* HEADINGS */
+h1,
+h2 {
+  font-family: "Cinzel", serif;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1e3c72;
+}
+
+.landing-title {
+  font-size: 26px;
+  margin-bottom: 30px;
+}
+
+/* BUTTON GROUP */
+.action-buttons {
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+}
+
+/* FORM INPUTS */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+}
+
+textarea {
+  resize: none;
+}
+
+/* BUTTONS */
+.btn,
+button {
+  font-family: "Inter", sans-serif;
+  padding: 12px 22px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+}
+
+button {
+  min-width: 120px;
+  margin-right: 6px;
+}
+
+button:hover,
+.btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* SMALL & DANGER BUTTONS */
+.btn.small {
+  padding: 8px 14px;
+  font-size: 13px;
+}
+
+.btn.danger {
+  background: linear-gradient(135deg, #b31217, #e52d27);
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+  font-size: 14px;
+}
+
+/* STATUS COLORS */
+.status.Open {
+  color: green;
+  font-weight: 600;
+}
+
+.status.InProgress {
+  color: orange;
+  font-weight: 600;
+}
+
+.status.Resolved {
+  color: red;
+  font-weight: 600;
+}
+
+/* MODAL */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* TOAST / ERROR */
+.toast.success {
+  background: #e6fffa;
+  color: #065f46;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.error-msg {
+  background: #fee2e2;
+  color: #7f1d1d;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
